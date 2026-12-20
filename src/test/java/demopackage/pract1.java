@@ -6,7 +6,10 @@ public class pract1 {
 	
 		System.out.println("this is test practice class");
 	}
-
+public void show(){
+	
+		System.out.println("this is test practice class");
+}
 	public static void main(String[] args) {
 		pract1 p= new pract1();
 		p.display();
