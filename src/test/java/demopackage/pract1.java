@@ -2,9 +2,15 @@ package demopackage;
 
 public class pract1 {
 
-	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+	public void display(){
+	
 		System.out.println("this is test practice class");
+	}
+
+	public static void main(String[] args) {
+		pract1 p= new pract1();
+		p.display();
+		
 	}
 
 }
