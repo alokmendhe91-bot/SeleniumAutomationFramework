@@ -13,6 +13,7 @@ public void show(){
 	public static void main(String[] args) {
 		pract1 p= new pract1();
 		p.display();
+		p.show();
 		
 	}
 
