@@ -8,7 +8,7 @@ public class pract1 {
 	}
 public void show(){
 	
-		System.out.println("this is test practice class");
+		System.out.println("this is test show method");
 }
 	public static void main(String[] args) {
 		pract1 p= new pract1();
